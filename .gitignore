@@ -1,0 +1,46 @@
+# For Windows PowerShell - copy and paste the whole block
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+sankeenv/
+*.env
+.env
+
+# Node.js / React
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary folders
+temp/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Package lock (optional - you can keep package-lock.json if you want)
+# package-lock.json
+"@ | Out-File -Encoding utf8 .gitignore
